@@ -1,0 +1,21 @@
+<?php
+
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class AssetReturn extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'name',
+        'email',
+        'asset_type',
+        'borrow_date',
+        'photo_path',
+        'reason',
+    ];
+}
